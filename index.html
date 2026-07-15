@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>rRw - Premium Car Rental</title>
+
+    <!-- Google Font Link -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- FontAwesome Icon Library CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- HEADER / HERO CONTAINER -->
+    <header class="hero-container">
+      <!-- NAVBAR -->
+      <nav class="navbar">
+        <div class="logo">rR<span>w</span></div>
+        <ul class="nav-links">
+          <li><a href="#" class="active">Home</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">Fleet</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <div class="search-bar">
+            <i class="fas fa-search"></i>
+            <input type="text" placeholder="Search ..." />
+          </div>
+          <div class="profile-icon">
+            <i class="fas fa-user-circle"></i>
+          </div>
+        </div>
+      </nav>
+
+      <!-- HERO CONTENT -->
+      <div class="hero-content">
+        <div class="hero-left">
+          <h1>Premium car<br />rental</h1>
+        </div>
+        <div class="hero-right">
+          <p>
+            We want you to have a stress-free rental experience, so we make it
+            easy to hire a car — by providing simple search tools, customer
+            reviews and plenty of pick-up locations across the city.
+          </p>
+        </div>
+      </div>
+
+      <!-- BOOKING SEARCH CONTAINER -->
+      <div class="booking-widget">
+        <div class="widget-tabs">
+          <button class="tab-btn active">Distance</button>
+          <button class="tab-btn">Hourly</button>
+          <button class="tab-btn">Flat Rate</button>
+        </div>
+        <div class="widget-fields">
+          <div class="field-group">
+            <label>Pick Up Address</label>
+            <input
+              type="text"
+              placeholder="From: address, airport, hotel, ..."
+            />
+          </div>
+          <div class="field-group">
+            <label>Drop Off Address</label>
+            <input
+              type="text"
+              placeholder="From: address, airport, hotel, ..."
+            />
+          </div>
+          <div class="field-group">
+            <label>Pick Up Date</label>
+            <input type="text" placeholder="12.06.2023" />
+          </div>
+          <div class="field-group">
+            <label>Pick Up Time</label>
+            <input type="text" placeholder="13:24 PM" />
+          </div>
+          <button class="search-btn">Search</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- SECTION 1: CAR CATEGORY GRID -->
+    <section class="category-section">
+      <h2 class="section-title">Car Category</h2>
+
+      <div class="category-grid">
+        <!-- Mercedes Card -->
+        <div
+          class="category-card"
+          style="background-image: url(&quot;images/benz.jpg&quot;)"
+        >
+          <div class="card-overlay">
+            <h3 class="card-name">Mercedes<br />—Benz</h3>
+            <a href="#" class="card-btn btn-blue">
+              <i class="fas fa-arrow-up" style="transform: rotate(45deg)"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Audi Card (Uses dark typography for visibility over light asset) -->
+        <div
+          class="category-card"
+          style="background-image: url(&quot;images/audi.jpg&quot;)"
+        >
+          <div class="card-overlay">
+            <h3 class="card-name text-dark">Audi</h3>
+            <a href="#" class="card-btn btn-white">
+              <i class="fas fa-arrow-up" style="transform: rotate(45deg)"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- BMW Card -->
+        <div
+          class="category-card"
+          style="background-image: url(&quot;images/bmw.jpg&quot;)"
+        >
+          <div class="card-overlay">
+            <h3 class="card-name">BMW</h3>
+            <a href="#" class="card-btn btn-white">
+              <i class="fas fa-arrow-up" style="transform: rotate(45deg)"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Porsche Card (Uses dark typography for visibility over light asset) -->
+        <div
+          class="category-card"
+          style="background-image: url(&quot;images/porsche.jpg&quot;)"
+        >
+          <div class="card-overlay">
+            <h3 class="card-name text-dark">Porsche</h3>
+            <a href="#" class="card-btn btn-white">
+              <i class="fas fa-arrow-up" style="transform: rotate(45deg)"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: TREND VEHICLES (BACKGROUND IMAGE FIT) -->
+    <section class="trend-section">
+      <div class="trend-header">
+        <h2 class="trend-section-title">Trend vehicles</h2>
+        <a href="#" class="view-all-btn">View all &rarr;</a>
+      </div>
+
+      <div class="trend-grid">
+        <!-- Card 1: BMW i4 (Featured Light Blue) -->
+        <div class="trend-card card-featured">
+          <div class="trend-card-top">
+            <h3 class="trend-car-name">BMW i4</h3>
+          </div>
+
+          <!-- This div completely covers the middle box area -->
+          <div
+            class="trend-car-bg-box"
+            style="background-image: url(&quot;images/i4.png.avif&quot;)"
+          ></div>
+
+          <div class="trend-card-bottom">
+            <span class="trend-price">$150/day</span>
+            <button class="trend-book-btn btn-filled">Book Now</button>
+          </div>
+        </div>
+
+        <!-- Card 2: Audi A7 -->
+        <div class="trend-card">
+          <div class="trend-card-top">
+            <h3 class="trend-car-name">Audi A7</h3>
+          </div>
+
+          <div
+            class="trend-car-bg-box"
+            style="background-image: url(&quot;images/A7.png&quot;)"
+          ></div>
+
+          <div class="trend-card-bottom">
+            <span class="trend-price">$130/day</span>
+            <button class="trend-book-btn">Book Now</button>
+          </div>
+        </div>
+
+        <!-- Card 3: Mercedes-Benz GLE -->
+        <div class="trend-card">
+          <div class="trend-card-top">
+            <h3 class="trend-car-name">Mercedes-Benz<br />GLE</h3>
+          </div>
+
+          <div
+            class="trend-car-bg-box"
+            style="
+              background-image: url(&quot;images/22-Mercedes-Benz-GLE-NightPackage.png&quot;);
+            "
+          ></div>
+
+          <div class="trend-card-bottom">
+            <span class="trend-price">$140/day</span>
+            <button class="trend-book-btn">Book Now</button>
+          </div>
+        </div>
+
+        <!-- Card 4: Porsche 911 -->
+        <div class="trend-card">
+          <div class="trend-card-top">
+            <h3 class="trend-car-name">Porsche 911</h3>
+          </div>
+
+          <div
+            class="trend-car-bg-box"
+            style="background-image: url(&quot;images/911.png&quot;)"
+          ></div>
+
+          <div class="trend-card-bottom">
+            <span class="trend-price">$180/day</span>
+            <button class="trend-book-btn">Book Now</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: FEATURES GRID BAR -->
+    <section class="features-bar">
+      <div class="feature-item">
+        <i class="fa-solid fa-mobile-screen-button feature-icon"></i>
+        <div class="feature-text">
+          <h4>Seamless booking</h4>
+        </div>
+      </div>
+
+      <div class="feature-item">
+        <i class="fa-solid fa-gem feature-icon"></i>
+        <div class="feature-text">
+          <h4>Premium privileges for regular customers</h4>
+        </div>
+      </div>
+
+      <div class="feature-item highlight-box">
+        <i class="fa-solid fa-clock-rotate-left feature-icon"></i>
+        <div class="feature-text">
+          <h4>
+            Change or cancel your booking up to 72 hours before the time of
+            pickup.
+          </h4>
+        </div>
+      </div>
+
+      <div class="feature-item">
+        <i class="fa-solid fa-hand-holding-dollar feature-icon"></i>
+        <div class="feature-text">
+          <h4>No recharging fees</h4>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: TESLA PROMOTIONAL HERO BANNER -->
+    <section
+      class="tesla-promo-section"
+      style="background-image: url(&quot;images/IMG_1949 2.jpG&quot;)"
+    >
+      <div class="tesla-promo-container">
+        <!-- Left Copy Text Block -->
+        <div class="tesla-promo-left">
+          <h2 class="promo-title">Book Tesla with<br />a big discount</h2>
+          <a href="#" class="promo-btn">Book Now</a>
+        </div>
+
+        <!-- Right Absolute Discount Blue Badge -->
+        <div class="tesla-promo-right">
+          <div class="discount-badge">
+            <span class="discount-num">50%</span>
+            <span class="discount-desc">For everyone<br />Tesla cars</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: FOOTER NAVIGATION & NEWSLETTER -->
+    <footer class="main-footer">
+      <div class="footer-top-container">
+        <!-- Left Logo & Newsletter Block -->
+        <div class="footer-brand-block">
+          <div class="footer-logo">rR<span>w</span></div>
+          <p class="newsletter-text">Subscribe to the newsletter</p>
+          <div class="newsletter-form">
+            <input type="email" placeholder="Email . . ." />
+            <button class="newsletter-submit-btn">
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Links Columns Grid -->
+        <div class="footer-links-grid">
+          <!-- Column 1 -->
+          <div class="footer-column">
+            <h3>Top cities</h3>
+            <ul>
+              <li><a href="#">New York</a></li>
+              <li><a href="#">London</a></li>
+              <li><a href="#">Berlin</a></li>
+              <li><a href="#">Los Angeles</a></li>
+              <li><a href="#">Paris</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 2 -->
+          <div class="footer-column">
+            <h3>Explore</h3>
+            <ul>
+              <li><a href="#">Intercity rides</a></li>
+              <li><a href="#">Limousine service</a></li>
+              <li><a href="#">Chauffeur service</a></li>
+              <li><a href="#">Private car service</a></li>
+              <li><a href="#">Airport transfer</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 3 -->
+          <div class="footer-column">
+            <h3>Intercity rides</h3>
+            <ul>
+              <li><a href="#">East Hampton - New York</a></li>
+              <li><a href="#">New York - Washington</a></li>
+              <li><a href="#">New York - Philadelphia</a></li>
+              <li><a href="#">Abu Dhabi - Dubai</a></li>
+              <li><a href="#">London - Birmingham</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Copyright & Socials Sub-bar -->
+      <div class="footer-bottom-bar">
+        <div class="footer-legal">
+          <span class="copyright-txt">&copy; 2026 rRw.</span>
+          <a href="#">Terms</a>
+          <a href="#">Privacy policy</a>
+          <a href="#">Legal notice</a>
+          <a href="#">Accessibility</a>
+        </div>
+        <div class="footer-socials">
+          <a href="#"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
